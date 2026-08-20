@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#090909"/>
+  <path d="M32 4 57 18v28L32 60 7 46V18Z" fill="none" stroke="#C9A44C"/>
+  <text x="32" y="39" fill="#E2C675" font-family="Georgia,serif" font-size="20" text-anchor="middle">ARS</text>
+</svg>

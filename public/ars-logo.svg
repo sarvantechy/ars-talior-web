@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title description">
+  <title id="title">ARS monogram</title>
+  <desc id="description">Asha Rani Studio initials framed by a fine golden thread</desc>
+  <defs>
+    <linearGradient id="gold" x1="24" y1="18" x2="156" y2="162" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1D990"/>
+      <stop offset="0.45" stop-color="#C9A44C"/>
+      <stop offset="1" stop-color="#8F6A21"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="4" fill="#090909"/>
+  <path d="M90 12 158 51v78l-68 39-68-39V51Z" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+  <path d="M90 20 151 55v70l-61 35-61-35V55Z" fill="none" stroke="#C9A44C" stroke-opacity=".34"/>
+  <path d="M31 121c21-9 28 17 50 8 17-7 19-28 36-28 12 0 16 12 30 7" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+  <path d="m142 41 5 32" stroke="#E2C675" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="141.6" cy="39" rx="2.8" ry="5.5" fill="none" stroke="#E2C675" stroke-width="1.5" transform="rotate(-9 141.6 39)"/>
+  <text x="90" y="108" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="57" letter-spacing="3" text-anchor="middle">ARS</text>
+  <circle cx="90" cy="144" r="2.2" fill="#C9A44C"/>
+</svg>

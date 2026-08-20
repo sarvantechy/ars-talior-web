@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ars-studio.4by4softwares.com/sitemap.xml
